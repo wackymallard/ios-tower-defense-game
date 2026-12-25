@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-preview
+.DS_Store
+ios/App/build
+ios/DerivedData
+ios/App/App/public
+xcuserdata
+# Recreated by `npm run ios:sync`
+ios/App/CapApp-SPM/symlinks
+# Never save keys or signing files
+.env*
+*.p8
+*.p12
+*.mobileprovision
